@@ -253,3 +253,48 @@
     padding: 24px 15px;
   }
 }
+/* RICONOSCIMENTI INDIVIDUALI - 6H CUP */
+
+.awards-grid {
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.award-card {
+  padding: 38px 20px;
+  border: 1px solid #d4af37;
+  background: linear-gradient(145deg, #192e4c, #0b192c);
+}
+
+.award-card > span {
+  font-size: 52px;
+  margin-bottom: 20px;
+}
+
+.award-card h3 {
+  color: #ffd76a;
+  font-size: clamp(19px, 2.2vw, 25px);
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  line-height: 1.25;
+  margin: 12px 0 16px;
+  text-shadow: 0 0 12px rgba(255, 215, 106, 0.2);
+}
+
+.award-card p {
+  color: #d3dbea;
+  font-size: 14px;
+  line-height: 1.5;
+  min-height: auto;
+}
+
+.award-card strong {
+  color: #ffd76a;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  display: inline-block;
+  margin-top: 18px;
+  border-top: 1px solid rgba(212, 175, 55, 0.5);
+  padding-top: 12px;
+}
