@@ -343,3 +343,17 @@
   border-top: 1px solid rgba(212, 175, 55, 0.5);
   padding-top: 12px;
 }
+/* FORZA DIMENSIONI PREMI 6H CUP */
+
+#premi .award-money {
+  font-size: 150px !important;
+  color: #ffd700 !important;
+  font-weight: 900 !important;
+}
+
+#premi .award-card h3 {
+  font-size: 28px !important;
+  color: #ffd700 !important;
+  font-weight: 900 !important;
+  letter-spacing: 2px !important;
+}
