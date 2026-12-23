@@ -91,3 +91,165 @@
     font-size: 14px;
   }
 }
+/* ==============================
+   6H CUP AWARDS
+============================== */
+
+#premi {
+  background: linear-gradient(145deg, #071426, #101f38);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 20px;
+  padding: 55px 25px;
+  margin-top: 40px;
+  overflow: hidden;
+}
+
+#premi .section-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+#premi .eyebrow {
+  color: #d4af37;
+  letter-spacing: 4px;
+  font-weight: 700;
+}
+
+#premi .section-header h2 {
+  color: #f2cf70;
+  font-size: clamp(30px, 5vw, 48px);
+  letter-spacing: 2px;
+  margin: 12px 0;
+}
+
+#premi .section-header p {
+  color: #c5cede;
+}
+
+.awards-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.award-main {
+  text-align: center;
+  padding: 38px 20px;
+  border: 1px solid #d4af37;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #172b49, #091629);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+.award-icon {
+  display: block;
+  font-size: 55px;
+  margin-bottom: 12px;
+}
+
+.award-label {
+  color: #d4af37;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.award-money {
+  color: #f5d477;
+  font-size: clamp(55px, 10vw, 90px);
+  font-weight: 900;
+  line-height: 1.1;
+  margin: 15px 0;
+  text-shadow: 0 0 25px rgba(212, 175, 55, 0.2);
+}
+
+.award-main h3 {
+  color: #fff;
+  font-size: 19px;
+  letter-spacing: 1px;
+}
+
+.award-main p {
+  color: #c5cede;
+}
+
+.award-trophy {
+  display: inline-block;
+  color: #f5d477;
+  border: 1px solid #d4af37;
+  border-radius: 30px;
+  padding: 9px 22px;
+  margin-top: 12px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.awards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.award-card {
+  text-align: center;
+  background: #12233b;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 15px;
+  padding: 28px 15px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.award-card:hover {
+  transform: translateY(-5px);
+  border-color: #d4af37;
+}
+
+.award-card > span {
+  display: block;
+  font-size: 38px;
+  margin-bottom: 14px;
+}
+
+.award-card h3 {
+  color: #f2cf70;
+  font-size: 15px;
+  letter-spacing: 1px;
+}
+
+.award-card p {
+  color: #c5cede;
+  font-size: 13px;
+  min-height: 35px;
+}
+
+.award-card strong {
+  display: inline-block;
+  color: #d4af37;
+  font-size: 11px;
+  letter-spacing: 1px;
+  margin-top: 10px;
+}
+
+.awards-footer {
+  text-align: center;
+  color: #d4af37;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-top: 35px;
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  #premi {
+    padding: 35px 15px;
+  }
+
+  .awards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .award-card {
+    padding: 24px 15px;
+  }
+}
