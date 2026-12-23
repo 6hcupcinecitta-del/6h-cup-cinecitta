@@ -363,11 +363,7 @@
   margin: 20px 0;
   text-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
 }
-  font-size: 28px !important;
-  color: #ffd700 !important;
-  font-weight: 900 !important;
-  letter-spacing: 2px !important;
-}
+  
 /* 6H CUP - TITOLI PREMI DEFINITIVI */
 
 #premi .awards-grid .award-card h3 {
